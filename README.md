@@ -41,6 +41,7 @@
 - [gemini-discord](https://github.com/Yamato-main/gemini-discord) - Turn your local Gemini CLI agent into an always-on Discord presence that also doubles as your personal server admin.
 - [AIHawk](https://github.com/feder-cr/Jobs_Applier_AI_Agent) - Drive a real Firefox from plain-English instructions: open pages, click, type, read and screenshot, through the real pointer and keyboard on a patched browser. Install: `gemini extensions install https://github.com/feder-cr/AIHawk`.
 - [BenchFleet](https://github.com/benchfleet/benchfleet-mcp) - Lets Gemini CLI use real Android phones connected to the BenchFleet app, with approvals and an audit log.
+- [RockDesk](https://github.com/rockdesk-io/rockdesk-skill) - AI-native remote control for Gemini CLI: run shell commands with real exit codes and background tasks, copy/sync files, mount remote directories (1-RTT), capture screenshots and drive mouse/keyboard, and forward TCP ports, serial ports, and USB devices across Windows, macOS, Linux, and Android by 9-digit device ID (peer-to-peer E2E encrypted, no public IP or open ports). Install: `gemini extensions install https://github.com/rockdesk-io/rockdesk-skill`.
 
 ## 3rd-Party Services
 

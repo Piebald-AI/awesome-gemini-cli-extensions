@@ -47,6 +47,8 @@
 - [RockDesk](https://github.com/rockdesk-io/rockdesk-skill) - AI-native remote control for Gemini CLI: run shell commands with real exit codes and background tasks, copy/sync files, mount remote directories (1-RTT), capture screenshots and drive mouse/keyboard, and forward TCP ports, serial ports, and USB devices across Windows, macOS, Linux, and Android by 9-digit device ID (peer-to-peer E2E encrypted, no public IP or open ports). Install: `gemini extensions install https://github.com/rockdesk-io/rockdesk-skill`.
 - [Pushary](https://github.com/Pushary/gemini-cli-extension) - Gemini CLI extension for Pushary's hosted MCP server (OAuth sign-in, no API key): Gemini asks you a question and waits for your answer from your phone or Mac, and sends you a push when a long task finishes or fails. Paid plans with a 3-day trial. Install: `gemini extensions install https://github.com/Pushary/gemini-cli-extension`, then `/mcp auth pushary`.
 
+- [**ReMCP**](https://github.com/getremcp/remcp) - Hosted OAuth MCP extension for Gemini CLI to inspect and operate computers explicitly paired to your account: files, terminals, Chromium and native desktop automation. Tools may change device state. Install: `gemini extensions install https://github.com/getremcp/remcp`.
+
 ## 3rd-Party Services
 
 - [Lusha](https://github.com/lusha-oss/lusha-mcp-plugin) - Find and enrich B2B contacts and companies with verified emails, direct dials, mobile numbers, and real-time buying signals. Bundles 4 prospecting skills plus a remote MCP server, with OAuth sign-in. Install: `gemini extensions install https://github.com/lusha-oss/lusha-mcp-plugin`.

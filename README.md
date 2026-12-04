@@ -211,6 +211,7 @@
 - [openradar](https://github.com/MikhailSagalaev/openradar) - Query live deduplicated IT, digital, and creative job vacancies and freelance orders, compute real posted-pay percentiles, and run X-Ray sourcing dorks via its remote Streamable HTTP MCP server (`https://openradar.fun/mcp?utm_source=awesome-gemini-cli-extensions&utm_medium=referral`). Install: `gemini extensions install https://github.com/MikhailSagalaev/openradar`. AGPL-3.0.
 - [AI Science Tracker](https://github.com/marcello-pichini/ai-science-tracker) - Search about 5,400 AI-enabled scientific discoveries, open research problems, AI math attack results and public vulnerabilities over a hosted, read-only MCP server, each result linked to its original source.
 - [Databuddy](https://github.com/databuddy-analytics/skills) - Cookieless web and product analytics from the hosted Databuddy MCP server: traffic, funnels, errors, Web Vitals, session replays, and why a metric moved. Sign in with your Databuddy account (OAuth). Install: `gemini extensions install https://github.com/databuddy-analytics/skills`.
+- [nowe-firmy](https://github.com/zordonintelligence/nowe-firmy-mcp) - Polish business registry (CEIDG): 5.81M companies with 200-500 new registrations every working day. Find firms by NIP, name, city or PKD industry code, see who registered in the last N days, and build CRM-ready prospect lists. Remote MCP server, free API key (5 searches/day). Install: `gemini extensions install https://github.com/zordonintelligence/nowe-firmy-mcp`.
 
 ## Contributing
 

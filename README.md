@@ -123,6 +123,7 @@
 - [MoltNode](https://github.com/tuantqse90/moltnode-mcp) - Read 31 blockchains over JSON-RPC and get DEX swap quotes, unsigned transactions and simulations via Chord, plus Chord market data (token boards, candles, wallet PnL). Two hosted MCP servers, no account or API key. Install: `gemini extensions install https://github.com/tuantqse90/moltnode-mcp`.
 - [Sprites](https://github.com/sprites-ai/ads-mcp-servers) - AI marketing agent for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, through Sprites' hosted MCP server (OAuth sign-in). It audits accounts, finds wasted spend and proposes changes as approval cards that only run after you approve. Needs a Sprites account; paid plans with a 7-day trial. Install: `gemini extensions install https://github.com/sprites-ai/ads-mcp-servers`.
 - [SightRadar](https://github.com/sightradar-hq/sightradar-skills) - Face recognition through the SightRadar API: find every photo a person appears in from one selfie, compare two faces, detect faces, bulk-index galleries and delete face data. Bundles 7 Agent Skills; needs a SightRadar API key (paid API).
+- [MentionFox](https://github.com/OsakaSaul/mentionfox-gemini-extension) - Cited research on any company or person from Gemini CLI: snapshots, full reports, credential checks and mention scans. Remote MCP server with MentionFox account sign-in; tools spend account credits. Install: `gemini extensions install https://github.com/OsakaSaul/mentionfox-gemini-extension`.
 
 ## Utilities
 

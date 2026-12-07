@@ -201,6 +201,7 @@
 - [Cloud SQL PostgreSQL Observability](https://github.com/gemini-cli-extensions/cloud-sql-postgresql-observability) - Provides a set of tools to interact with Cloud SQL for PostgreSQL monitoring metrics.
 - [Cloud SQL SQL Server Observability](https://github.com/gemini-cli-extensions/cloud-sql-sqlserver-observability) - Provides a set of tools to interact with Cloud SQL for SQL Server monitoring metrics.
 - [Runheed](https://runheed.com/mcp-server?utm_source=awesome-gemini-cli-extensions) - Error tracking your coding agent can read: search production errors, read stack traces and breadcrumbs, fix them and mark them resolved with a note. Remote MCP server with OAuth sign-in plus a `GEMINI.md` context file. Paid hosted service from $29/month with a 7-day trial; a demo server with sample errors needs no account. Install: `gemini extensions install https://github.com/getrunheed/runheed-plugin`
+- [cachescope](https://github.com/TranHoaiPhu/cachescope) - Offline prompt cache analyzer, root-cause miss debugger (`ttl_expired`, `prefix_mutation`, `uncached_tail`, `model_switch`), and 5m vs 1h TTL ROI simulator for Claude Code, Pi, and Codex CLI transcripts. Zero runtime dependencies, read-only stdio MCP server + `GEMINI.md` guidance. Install: `gemini extensions install https://github.com/TranHoaiPhu/cachescope`.
 
 ## Data & Analytics
 

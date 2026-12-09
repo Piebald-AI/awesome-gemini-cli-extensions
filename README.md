@@ -185,6 +185,7 @@
 - [KoalaFix](https://github.com/KoalaFix/koalafix-connect) - One shared memory for your team's AI agents, and a check-in before each edit so they don't collide. Remote, OAuth. Install: `gemini extensions install https://github.com/KoalaFix/koalafix-connect`.
 - [HardenShip](https://github.com/TranHoaiPhu/hardenship) - Zero-dependency defensive SAST and secret scanner (UTF-8 and UTF-16-LE), `dist/` release-artifact gate (sourcemaps, `.pyc`, `.pdb`, backups, signatures), STRIDE threat modeler, and 6 Agent Skills for 5-layer code hardening with SARIF 2.1.0 output. MIT. Install: `gemini extensions install https://github.com/TranHoaiPhu/hardenship`.
 - [Awesome Agent Skills](https://github.com/khasky/awesome-agent-skills) - 50 Agent Skills for code review, read-only audits (security, performance, architecture, dependencies, accessibility), test writing, debugging and git history work; each skill ends with the check that proves its claim. MIT.
+- [Silverback](https://github.com/khasky/silverback) - Loads a stack-agnostic AGENTS.md ruleset into Gemini CLI's context (boundaries, security, a verification gate before any "done" claim, commit conventions), with rule modules in `rules/` that the agent reads only when a task matches.
 
 ## Cloud & Dev Tools
 

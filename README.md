@@ -39,7 +39,8 @@
 - [ArchLang](https://github.com/ChanMeng666/archlang) - Floor plans as code: Gemini writes a plain-text `.arch` file and the compiler draws a dimensioned plan (SVG, DXF, PDF) and reports what is wrong. The extension bundles the ArchLang MCP server (compile, describe, lint, validate, fix and more). MIT. Install: `gemini extensions install https://github.com/ChanMeng666/archlang`.
 - [QRdx](https://github.com/qrdxinc/qrdx) - Styled, scannable QR codes in Gemini CLI: the hosted QRdx MCP server for scan-checked designs, barcodes, and Wi-Fi, contact and payment codes, plus a skill that runs the QRdx CLI. These need no account or key. Install: `gemini extensions install https://github.com/qrdxinc/qrdx`
 - [tierlistmaps](https://github.com/walidboulanouar/tierlistmaps-mcp) - Tier lists, 2x2 maps, alignment charts, Venn diagrams and maps of countries with real logos: Gemini makes the map over the hosted tierlistmaps MCP server and gives you an edit link to drag things into place and download a PNG. No account or API key. Install: `gemini extensions install https://github.com/walidboulanouar/tierlistmaps-mcp`.
-
+- [Zebracat](https://github.com/zebracatai/skills) - Short AI videos from an idea, script or link: plan first with the exact price, then generate with voiceover in 170+ languages, music and captions, and translate into 25+ languages. Hosted MCP server with OAuth sign-in, plus 10 Agent Skills. Install: `gemini extensions install https://github.com/zebracatai/skills`
+- 
 ## Automation & Remote Access
 
 - [gemini-discord](https://github.com/Yamato-main/gemini-discord) - Turn your local Gemini CLI agent into an always-on Discord presence that also doubles as your personal server admin.

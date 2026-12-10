@@ -143,6 +143,7 @@
 - [Keep Mac Awake](https://github.com/bartdudzic/keepmacawake) - Lets Gemini CLI keep a MacBook awake with the lid closed while long tasks run, through the Keep Mac Awake macOS app: a timed session before long work, stopped when it is done; it asks before a session without a time limit, battery use, installing the app or buying. Skill as the extension's context file; the app is paid, with a free trial. [Website](https://keepmacawake.com/?utm_source=awesome-gemini-cli-extensions&utm_medium=referral&utm_campaign=listing). Install: `gemini extensions install https://github.com/bartdudzic/keepmacawake`.
 - [ai-agent-skills](https://github.com/ysskrishna/ai-agent-skills) - 17 structured-thinking skills for Gemini CLI (five whys, pre-mortem, trade-off analysis, first principles, SWOT), installed as an extension from gemini-extension.json. Skills load by description, so nothing is added to every prompt. MIT. Install: `gemini extensions install https://github.com/ysskrishna/ai-agent-skills`.
 - [SensAI Free Skills](https://github.com/sensai-academy/sensai-free-skills) - Eight free Agent Skills for content editing, semantic SEO and AI search, installable as a Gemini CLI extension.
+- [One Dark Classic](https://github.com/navarasu/onedark.nvim) - One Dark themes for Gemini CLI: 6 dark styles and a light version of each, matching onedark.nvim, VS Code and your terminal. Install: `gemini extensions install https://github.com/navarasu/onedark.nvim`.
 
 ## Development
 

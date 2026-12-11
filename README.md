@@ -192,6 +192,7 @@
 - [HardenShip](https://github.com/TranHoaiPhu/hardenship) - Zero-dependency defensive SAST and secret scanner (UTF-8 and UTF-16-LE), `dist/` release-artifact gate (sourcemaps, `.pyc`, `.pdb`, backups, signatures), STRIDE threat modeler, and 6 Agent Skills for 5-layer code hardening with SARIF 2.1.0 output. MIT. Install: `gemini extensions install https://github.com/TranHoaiPhu/hardenship`.
 - [Awesome Agent Skills](https://github.com/khasky/awesome-agent-skills) - 50 Agent Skills for code review, read-only audits (security, performance, architecture, dependencies, accessibility), test writing, debugging and git history work; each skill ends with the check that proves its claim. MIT.
 - [Silverback](https://github.com/khasky/silverback) - Loads a stack-agnostic AGENTS.md ruleset into Gemini CLI's context (boundaries, security, a verification gate before any "done" claim, commit conventions), with rule modules in `rules/` that the agent reads only when a task matches.
+- [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) - AST-based semantic code search over the current codebase with the `ccc` CLI: tree-sitter chunks, embeddings in sqlite-vec from a local model or a cloud provider, incremental re-indexing. The extension adds the `ccc mcp` server and the `ccc` skill's instructions as `GEMINI.md`; it needs `ccc` on `PATH` (`uv tool install 'cocoindex-code[full]'`). Install: `gemini extensions install https://github.com/cocoindex-io/cocoindex-code`.
 
 ## Cloud & Dev Tools
 

@@ -139,6 +139,7 @@
 - [Screenhawk](https://github.com/trollwick/screenhawk) - Designed page and app templates and components as code, with design tokens and motion, from the Screenhawk MCP.
 - [Ultra](https://github.com/ultramcp/ultra-gemini-extension) - Connects Gemini CLI to an Ultra workspace so it can search and update team knowledge, use shared skills, and create or find work cards. Remote MCP server at `https://www.ultramcp.com/mcp` with OAuth sign-in, plus a `GEMINI.md` context file. Install: `gemini extensions install https://github.com/ultramcp/ultra-gemini-extension`.
 - [Suprsonic](https://github.com/founden-bot/suprsonic-gemini-extension) - Web data, voice and images for Gemini CLI through one hosted MCP server: Google search (web, News, Scholar, Shopping, Maps places and reviews), page scraping to Markdown, screenshots, company enrichment, work email finding and verification, phone validation, image generation, text to speech and transcription. OAuth sign-in on first use; 25 free credits, then prepaid credits from $9, charged only on successful calls. Install: `gemini extensions install https://github.com/founden-bot/suprsonic-gemini-extension`.
+- [Sorgera E-Invoicing](https://github.com/cannmatik/sorgera-agent-plugins) - Validate Peppol BIS 3.0/3.1, PINT, ZUGFeRD 2.5, XRechnung 3.0, Factur-X 1.09 and KSeF FA(3) invoices and look up Peppol participants. Remote MCP server; lookup tools are free without a token. Install: `gemini extensions install https://github.com/cannmatik/sorgera-agent-plugins`.
 
 ## Utilities
 

@@ -156,6 +156,7 @@
 - [One Dark Classic](https://github.com/navarasu/onedark.nvim) - One Dark themes for Gemini CLI: 6 dark styles and a light version of each, matching onedark.nvim, VS Code and your terminal. Install: `gemini extensions install https://github.com/navarasu/onedark.nvim`.
 - [i-have-dyslexia](https://github.com/zyx1121/i-have-dyslexia) - Opt-in Agent Skill that lays out Gemini's replies for readers with dyslexia: the answer first, short sentences, one idea per bullet, bold anchor words, no walls of text. Turn it on with `/i-have-dyslexia`; Gemini asks before it activates the skill. MIT. Install: `gemini extensions install https://github.com/zyx1121/i-have-dyslexia`.
 - [Rankmaxxing](https://github.com/justrank/seo-geo-rankmaxxing) - SEO and GEO skills: get your business listed, cited and found by search and AI engines.
+- [Look First](https://github.com/Moaz-Khur/look-first) - Working habits for Gemini CLI: works out what a messy request means, shows a short brief before costly work, and tags which facts it checked.
 
 ## Development
 

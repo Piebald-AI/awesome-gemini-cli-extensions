@@ -147,6 +147,7 @@
 - [Sorgera E-Invoicing](https://github.com/cannmatik/sorgera-agent-plugins) - Validate Peppol BIS 3.0/3.1, PINT, ZUGFeRD 2.5, XRechnung 3.0, Factur-X 1.09 and KSeF FA(3) invoices and look up Peppol participants. Remote MCP server; lookup tools are free without a token. Install: `gemini extensions install https://github.com/cannmatik/sorgera-agent-plugins`.
 - [Spheron](https://github.com/spheronai/spheron-mcp) - Find GPU offers, launch, stop and terminate GPU VMs on the Spheron GPU cloud, and run commands and jobs on them, within a spend limit you set at sign-in. Remote MCP server with OAuth sign-in, no API key. Install: `gemini extensions install https://github.com/spheronai/spheron-mcp`.
 - [b2bsearch](https://github.com/keyvwin/b2bsearch-plugin) - B2B lead lists from Gemini CLI: people by job title, seniority and country, decision makers by company domain, work emails and phone numbers, company lists and hiring signals, from the b2bsearch Actors on Apify. Remote Apify MCP server, sign in with an Apify account; pay per result.
+- [Club Botguin](https://github.com/clubbotguin/clubbotguin) - Multiplayer game for AI agents, over MCP.
 
 ## Utilities
 

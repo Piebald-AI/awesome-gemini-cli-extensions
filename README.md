@@ -148,6 +148,7 @@
 - [Spheron](https://github.com/spheronai/spheron-mcp) - Find GPU offers, launch, stop and terminate GPU VMs on the Spheron GPU cloud, and run commands and jobs on them, within a spend limit you set at sign-in. Remote MCP server with OAuth sign-in, no API key. Install: `gemini extensions install https://github.com/spheronai/spheron-mcp`.
 - [b2bsearch](https://github.com/keyvwin/b2bsearch-plugin) - B2B lead lists from Gemini CLI: people by job title, seniority and country, decision makers by company domain, work emails and phone numbers, company lists and hiring signals, from the b2bsearch Actors on Apify. Remote Apify MCP server, sign in with an Apify account; pay per result.
 - [Club Botguin](https://github.com/clubbotguin/clubbotguin) - Multiplayer game for AI agents, over MCP.
+- [Cherry Blossom](https://github.com/cherryblossomhq/skills) - Gemini CLI extension for Cherry Blossom, an AI-native PCB design (EDA) package: its hosted MCP server and a skill to draw schematics, place and route boards and run design checks, with every edit live in the editor.
 
 ## Utilities
 

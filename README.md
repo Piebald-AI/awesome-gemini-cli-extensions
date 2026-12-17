@@ -240,6 +240,7 @@
 - [cachescope](https://github.com/TranHoaiPhu/cachescope) - Offline prompt cache analyzer, root-cause miss debugger (`ttl_expired`, `prefix_mutation`, `uncached_tail`, `model_switch`), and 5m vs 1h TTL ROI simulator for Claude Code, Pi, and Codex CLI transcripts. Zero runtime dependencies, read-only stdio MCP server + `GEMINI.md` guidance. Install: `gemini extensions install https://github.com/TranHoaiPhu/cachescope`.
 - [Zabbix MCP Server](https://github.com/initMAX/zabbix-mcp-server) - Connects Gemini CLI to your self-hosted Zabbix MCP Server: the complete Zabbix API as MCP tools (hosts, triggers, problems, graphs, capacity forecasts). Asks for the server's `/mcp` address and a token. Install: `gemini extensions install https://github.com/initMAX/zabbix-mcp-server`
 - [Monoscope](https://github.com/monoscope-tech/skills) - Skills for Monoscope, open-source observability on your own S3 bucket: investigate incidents from logs, traces and metrics, triage issues and alerts, write KQL, manage monitors and dashboards as code, and instrument apps with OpenTelemetry.
+- [traceroot](https://github.com/traceroot-ai/traceroot-skills) - Four skills and a docs search MCP server for traceroot, an open-source observability platform for AI agents: add tracing to an LLM app, send a first trace, read traces and evaluation runs from the terminal, and write offline evals. Needs a traceroot account or a self-hosted instance.
 
 ## Data & Analytics
 

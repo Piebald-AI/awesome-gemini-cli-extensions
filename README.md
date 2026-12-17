@@ -55,6 +55,8 @@
 - [AndroidNexus](https://github.com/devicenexus/androidnexus-ai-plugins) - Android Enterprise device management: check fit and device support, plan enrollment and kiosks, then investigate your fleet and confirm policy changes. Remote MCP server with OAuth sign-in. Install: `gemini extensions install https://github.com/devicenexus/androidnexus-ai-plugins`.
 - [computer-use-mini](https://github.com/joenayer/computer-use-mini) - Local computer use and signed-in Chrome automation in one ~8 MB zero-`unsafe` Rust Streamable HTTP MCP binary (21 tools, <5k schema tokens) with live 2FA human takeover, shell/PTY, ripgrep/atomic filesystem, and desktop GUI control (via optional `cua-driver`) on Windows, Linux, and macOS. MIT / Apache-2.0. Install: `gemini extensions install https://github.com/joenayer/computer-use-mini`.
 
+- [**ReMCP**](https://github.com/getremcp/remcp) - Hosted OAuth MCP extension for Gemini CLI to inspect and operate computers explicitly paired to your account: files, terminals, Chromium and native desktop automation. Tools may change device state. Install: `gemini extensions install https://github.com/getremcp/remcp`.
+
 ## 3rd-Party Services
 
 - [Lusha](https://github.com/lusha-oss/lusha-mcp-plugin) - Find and enrich B2B contacts and companies with verified emails, direct dials, mobile numbers, and real-time buying signals. Bundles 4 prospecting skills plus a remote MCP server, with OAuth sign-in. Install: `gemini extensions install https://github.com/lusha-oss/lusha-mcp-plugin`.

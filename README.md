@@ -150,6 +150,7 @@
 - [b2bsearch](https://github.com/keyvwin/b2bsearch-plugin) - B2B lead lists from Gemini CLI: people by job title, seniority and country, decision makers by company domain, work emails and phone numbers, company lists and hiring signals, from the b2bsearch Actors on Apify. Remote Apify MCP server, sign in with an Apify account; pay per result.
 - [Club Botguin](https://github.com/clubbotguin/clubbotguin) - Multiplayer game for AI agents, over MCP.
 - [Cherry Blossom](https://github.com/cherryblossomhq/skills) - Gemini CLI extension for Cherry Blossom, an AI-native PCB design (EDA) package: its hosted MCP server and a skill to draw schematics, place and route boards and run design checks, with every edit live in the editor.
+- [RipClip](https://github.com/RipClipDev/ripclip-gemini) - Clip long videos (Kick and Twitch VODs, YouTube, TikTok and X links, podcasts) into captioned vertical clips, edit them and plan posts from Gemini CLI, through RipClip's hosted MCP server.
 
 ## Utilities
 

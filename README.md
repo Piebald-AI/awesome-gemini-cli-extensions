@@ -151,6 +151,7 @@
 - [Club Botguin](https://github.com/clubbotguin/clubbotguin) - Multiplayer game for AI agents, over MCP.
 - [Cherry Blossom](https://github.com/cherryblossomhq/skills) - Gemini CLI extension for Cherry Blossom, an AI-native PCB design (EDA) package: its hosted MCP server and a skill to draw schematics, place and route boards and run design checks, with every edit live in the editor.
 - [VOYGR: Local Business Leads](https://github.com/voygr-tech/local-business-leads) - Finds US local businesses by type and city and returns the owner's name, business email and phone number, plus open/closed status and hours. Searches 16M+ US places. Builds lead lists and fills in a CSV you bring. Bundles a skill plus the remote MCP server `https://api.voygr.tech/places/mcp` with OAuth sign-in on first use, no API key. Install: `gemini extensions install https://github.com/voygr-tech/local-business-leads`.
+- [Mimon](https://github.com/Codehagen/mimon-agent) - Coordinated Creator launches for software on X. Brands follow their launches, the Creators who posted and what the posts brought, and set up a launch; Creators see their offers, posts and earnings and hand in their post link. Remote MCP server with OAuth sign-in, no API key; never writes a Creator's post, moves money or posts to X. Install: `gemini extensions install https://github.com/Codehagen/mimon-agent`.
 
 ## Utilities
 

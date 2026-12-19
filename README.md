@@ -223,6 +223,7 @@
 
 ## Cloud & Dev Tools
 
+- [FastGPU](https://github.com/founden-bot/fastgpu-gemini) - Compare live cloud GPU rental prices across 45+ clouds (H100, H200, B200, A100, L40S, RTX 5090), size open-model VRAM requirements, and estimate LoRA/QLoRA fine-tuning costs with `/fastgpu:price`, `/fastgpu:fit`, and `/fastgpu:finetune`. Zero auth via hosted MCP (`https://fastgpu.co/api/mcp`). Install: `gemini extensions install https://github.com/founden-bot/fastgpu-gemini`.
 - [MCP Toolbox](https://github.com/GoogleCloudPlatform/mcp-toolbox-plugin) - Develop and query your custom tools using the power of natural language, directly from your command line through MCP Toolbox. Go from an idea to a running, invocable tool in minutes, without ever leaving your terminal.
 
 ## Databases
@@ -271,6 +272,7 @@
 - [Groundsocial](https://github.com/shivanshmehendiratta/groundsocial-mcp) - Public social and web data as JSON from Gemini CLI: Reddit threads with full comment trees, X posts with view counts, TikTok, Instagram and YouTube videos with comments and transcripts, Google results and Hacker News, over the hosted Groundsocial MCP server (157 read-only tools by default; change `?platforms=` for LinkedIn, Bluesky, Amazon, app stores and 70+ more). Asks for an API key as an extension setting (100 free credits, then prepaid). Bundles a context file and an Agent Skill for the REST API. Install: `gemini extensions install https://github.com/shivanshmehendiratta/groundsocial-mcp`.
 - [SportsDataHQ](https://github.com/sports-data-hq/sportsdatahq-skills) - Connects hosted MCP servers for nine sports (soccer, basketball, football, baseball, hockey, tennis, golf, UFC, cricket): schedules, play-by-play, ratings and stats. Each server needs a free API key. Install: `gemini extensions install https://github.com/sports-data-hq/sportsdatahq-skills`.
 - [Beyibo Growth MCP](https://github.com/berdemyahsi/beyibo-growth-mcp) - Zero-dependency local stdio MCP server for mobile app growth: Apple Ads CPT bid ladders, Google Ads search-term n-gram waste, 42-country App Store/Play PPP pricing, ad creative wedge scoring, 1-star review clustering, ASO metadata audits, and paywall unit economics. Runs offline with no API keys required. MIT. [Website](https://beyibo.com/mcp/?utm_source=awesome-gemini-cli-extensions&utm_medium=referral). Install: `gemini extensions install https://github.com/berdemyahsi/beyibo-growth-mcp`.
+- [RobotTraining.jobs](https://github.com/founden-bot/robot-training-jobs-open-data) - Search 1,100+ live robotics engineer, ROS 2, Isaac Sim/MuJoCo simulation, VLA, teleoperation, AV/drone, and remote AI-training specialist roles ($40 to $200/hr) plus daily hourly pay benchmarks across 92 employers via a free, keyless Streamable HTTP MCP server (`https://robottraining.jobs/api/mcp`) and `GEMINI.md` context file. CC BY 4.0. Install: `gemini extensions install https://github.com/founden-bot/robot-training-jobs-open-data`.
 
 ## Contributing
 

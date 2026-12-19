@@ -57,6 +57,7 @@
 
 ## 3rd-Party Services
 
+- [HeyAlgo](https://github.com/algominds-ai/heyalgo-plugin) - Official Gemini CLI extension for HeyAlgo by Algominds: dated B2B buying-signal buyer research, verified business email enrichment, multichannel outreach drafting (Email, LinkedIn, SMS, AI Voice), and Master Inbox triage with approval before live sends. Bundles 5 Agent Skills and connects to the hosted HeyAlgo MCP server `https://app.heyalgo.ai/api/mcp` over Streamable HTTP with browser OAuth 2.1 (no API key required; free to start with 15,000 research credits). Install: `gemini extensions install https://github.com/algominds-ai/heyalgo-plugin`.
 - [Lusha](https://github.com/lusha-oss/lusha-mcp-plugin) - Find and enrich B2B contacts and companies with verified emails, direct dials, mobile numbers, and real-time buying signals. Bundles 4 prospecting skills plus a remote MCP server, with OAuth sign-in. Install: `gemini extensions install https://github.com/lusha-oss/lusha-mcp-plugin`.
 - [Zambo](https://github.com/zambodotdev/zambo-mcp) - Give your AI hands. One URL. Type a job. Get a receipt. 120 native MCP tools across 17 products behind one zero-auth remote endpoint — free 20 calls/tool/day, no account. Install: `gemini extensions install https://github.com/zambodotdev/zambo-mcp`.
 - [Obsidian](https://github.com/thoreinstein/gemini-obsidian) - Connect Gemini to your Obsidian vault through a local RAG MCP server with `/obsidian:*` commands to interact with your vault.

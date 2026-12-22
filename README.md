@@ -172,6 +172,7 @@
 - [Rankmaxxing](https://github.com/justrank/seo-geo-rankmaxxing) - SEO and GEO skills: get your business listed, cited and found by search and AI engines.
 - [Look First](https://github.com/Moaz-Khur/look-first) - Working habits for Gemini CLI: works out what a messy request means, shows a short brief before costly work, and tags which facts it checked.
 - [Ask Once](https://github.com/Moaz-Khur/ask-once) - Turns a vague request, rough project goal or vague bug report into one clear, token-saving prompt for Gemini CLI, asking at most two questions. Install: `gemini extensions install https://github.com/Moaz-Khur/ask-once`.
+- [argument-map](https://github.com/tonydzi/argument-map) - Turns any hypothesis into an argument map instead of a verdict: five lenses give claims with evidence ratings, a verifier sets the confidence tier, and a standard-library Python script renders one self-contained HTML page. Install: `gemini extensions install https://github.com/tonydzi/argument-map`.
 
 ## Development
 

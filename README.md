@@ -45,6 +45,7 @@
 
 ## Automation & Remote Access
 
+- [A1 Lane](https://github.com/a1lane/a1lane) - Official Gemini CLI extension (`https://a1lane.ai/gemini-cli`) connecting to A1 Lane's hosted Streamable HTTP MCP server (`https://a1lane.ai/mcp/v1`, OAuth 2.1 + PKCE) for scheduling and publishing across 12 social platforms, plus 6 community connectors, with post-publish delivery receipts.
 - [gemini-discord](https://github.com/Yamato-main/gemini-discord) - Turn your local Gemini CLI agent into an always-on Discord presence that also doubles as your personal server admin.
 - [AIHawk](https://github.com/feder-cr/Jobs_Applier_AI_Agent) - Drive a real Firefox from plain-English instructions: open pages, click, type, read and screenshot, through the real pointer and keyboard on a patched browser. Install: `gemini extensions install https://github.com/feder-cr/AIHawk`.
 - [BenchFleet](https://github.com/benchfleet/benchfleet-mcp) - Lets Gemini CLI use real Android phones connected to the BenchFleet app, with approvals and an audit log.

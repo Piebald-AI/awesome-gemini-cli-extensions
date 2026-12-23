@@ -179,6 +179,8 @@
 - [Look First](https://github.com/Moaz-Khur/look-first) - Working habits for Gemini CLI: works out what a messy request means, shows a short brief before costly work, and tags which facts it checked.
 - [Ask Once](https://github.com/Moaz-Khur/ask-once) - Turns a vague request, rough project goal or vague bug report into one clear, token-saving prompt for Gemini CLI, asking at most two questions. Install: `gemini extensions install https://github.com/Moaz-Khur/ask-once`.
 
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Free open-source (MIT) GEO/SEO technical audit Gemini CLI extension & MCP server (`gemini-extension.json`): checks 16 AI crawlers in `robots.txt`, `/llms.txt`, XML sitemaps, and SSR meta/JSON-LD/page structure locally with zero API key, plus optional SupaSEO cloud GEO tools.
+
 ## Development
 
 - [Plan commands](https://github.com/jjdelorme/plan-commands) - Gemini CLI Extension with Custom Commands for plan, refine, implement.

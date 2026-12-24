@@ -165,6 +165,7 @@
 - [ArabyHost](https://github.com/arabyhost/arabyhost-mcp) - Four website skills that work on any cPanel host (fix a broken site, put a project online, keep email out of spam, check before launch), plus the remote MCP server for ArabyHost hosting accounts. OAuth sign-in with `/mcp auth arabyhost`; you choose the site it can reach and whether it may only read. ArabyHost is a paid service. Install: `gemini extensions install https://github.com/arabyhost/arabyhost-mcp`.
 - [ArabyHost Domains](https://github.com/arabyhost/arabyhost-domains-mcp) - Check whether a domain name is free and what it costs in Egyptian pounds, Saudi riyals or US dollars. Read-only remote MCP server, no account and no key. Install: `gemini extensions install https://github.com/arabyhost/arabyhost-domains-mcp`.
 - [ArabyBot](https://github.com/arabybot/arabybot-mcp) - Two WhatsApp Business skills: write a message template that Meta accepts, and send notifications and one-time codes from your own code through the ArabyBot API (paid service). Install: `gemini extensions install https://github.com/arabybot/arabybot-mcp`.
+- [Carbium](https://github.com/carbium-sh/carbium-js) - Solana RPC and DAS reads, router quotes, unsigned router transactions, token data and account usage from Carbium. Quotes and eight public RPC methods work with no key; DAS and the other RPC methods need a service key. Nothing is signed or sent. Install: `gemini extensions install https://github.com/carbium-sh/carbium-js`.
 
 ## Utilities
 

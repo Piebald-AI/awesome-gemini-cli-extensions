@@ -179,6 +179,7 @@
 - [Rankmaxxing](https://github.com/justrank/seo-geo-rankmaxxing) - SEO and GEO skills: get your business listed, cited and found by search and AI engines.
 - [Look First](https://github.com/Moaz-Khur/look-first) - Working habits for Gemini CLI: works out what a messy request means, shows a short brief before costly work, and tags which facts it checked.
 - [Ask Once](https://github.com/Moaz-Khur/ask-once) - Turns a vague request, rough project goal or vague bug report into one clear, token-saving prompt for Gemini CLI, asking at most two questions. Install: `gemini extensions install https://github.com/Moaz-Khur/ask-once`.
+- [Wondel.ai Skills](https://github.com/wondelai/skills) - 67 Agent Skills that apply methods from well-known business, design and engineering books to your own product: pricing, positioning, usability reviews, refactoring, system design. MIT. Install: `gemini extensions install https://github.com/wondelai/skills`.
 
 ## Development
 

@@ -179,6 +179,7 @@
 - [Rankmaxxing](https://github.com/justrank/seo-geo-rankmaxxing) - SEO and GEO skills: get your business listed, cited and found by search and AI engines.
 - [Look First](https://github.com/Moaz-Khur/look-first) - Working habits for Gemini CLI: works out what a messy request means, shows a short brief before costly work, and tags which facts it checked.
 - [Ask Once](https://github.com/Moaz-Khur/ask-once) - Turns a vague request, rough project goal or vague bug report into one clear, token-saving prompt for Gemini CLI, asking at most two questions. Install: `gemini extensions install https://github.com/Moaz-Khur/ask-once`.
+- [DotBGE (`bge-encryption`)](https://github.com/dotbge/bge-cli) - Local-first file and folder encryption for Gemini CLI in the open `.bge` v3 format (RSA-4096-OAEP + AES-256-GCM) via the free `bge` CLI: encrypts to a public-key-only address book (`~/.bge`) with pinned Key IDs (`--recipient-id`), post-write `--verify`, and versioned `--json` output without exposing private keys or passphrases. [Website](https://dotbge.app/agents?utm_source=awesome-gemini-cli-extensions&utm_medium=referral). Install: `gemini extensions install https://github.com/dotbge/bge-cli`.
 
 ## Development
 

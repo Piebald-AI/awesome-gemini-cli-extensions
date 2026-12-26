@@ -165,6 +165,7 @@
 - [ArabyHost](https://github.com/arabyhost/arabyhost-mcp) - Four website skills that work on any cPanel host (fix a broken site, put a project online, keep email out of spam, check before launch), plus the remote MCP server for ArabyHost hosting accounts. OAuth sign-in with `/mcp auth arabyhost`; you choose the site it can reach and whether it may only read. ArabyHost is a paid service. Install: `gemini extensions install https://github.com/arabyhost/arabyhost-mcp`.
 - [ArabyHost Domains](https://github.com/arabyhost/arabyhost-domains-mcp) - Check whether a domain name is free and what it costs in Egyptian pounds, Saudi riyals or US dollars. Read-only remote MCP server, no account and no key. Install: `gemini extensions install https://github.com/arabyhost/arabyhost-domains-mcp`.
 - [ArabyBot](https://github.com/arabybot/arabybot-mcp) - Two WhatsApp Business skills: write a message template that Meta accepts, and send notifications and one-time codes from your own code through the ArabyBot API (paid service). Install: `gemini extensions install https://github.com/arabybot/arabybot-mcp`.
+- [Crossly](https://github.com/crossly-dev/crossly-gemini) - Crosslist on eBay, Poshmark, Mercari, Depop, Etsy and more from Gemini CLI: listings, inventory, orders, sales and offers through the Crossly MCP server (`@crossly/mcp`), with `/crossly:sales`, `/crossly:stale` and `/crossly:crosspost` commands. Requires a Crossly personal access token. Install: `gemini extensions install https://github.com/crossly-dev/crossly-gemini`.
 
 ## Utilities
 

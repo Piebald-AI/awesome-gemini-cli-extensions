@@ -241,6 +241,7 @@
 
 - [FastGPU](https://github.com/founden-bot/fastgpu-gemini) - Compare live cloud GPU rental prices across 45+ clouds (H100, H200, B200, A100, L40S, RTX 5090), size open-model VRAM requirements, and estimate LoRA/QLoRA fine-tuning costs with `/fastgpu:price`, `/fastgpu:fit`, and `/fastgpu:finetune`. Zero auth via hosted MCP (`https://fastgpu.co/api/mcp`). Install: `gemini extensions install https://github.com/founden-bot/fastgpu-gemini`.
 - [MCP Toolbox](https://github.com/GoogleCloudPlatform/mcp-toolbox-plugin) - Develop and query your custom tools using the power of natural language, directly from your command line through MCP Toolbox. Go from an idea to a running, invocable tool in minutes, without ever leaving your terminal.
+- [Apidly](https://github.com/apidly-ltd/apidly-mcp) - Price, launch and manage GPU servers on Apidly from Gemini CLI. Read-only by default, with an optional hourly price cap. Needs an Apidly API key in `APIDLY_API_KEY`. Install: `gemini extensions install https://github.com/apidly-ltd/apidly-mcp`.
 
 ## Databases
 

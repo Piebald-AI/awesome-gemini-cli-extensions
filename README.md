@@ -236,6 +236,7 @@
 - [PasteShield](https://github.com/963239327/pasteshield-secret-sanitizer) - Masks API keys, tokens and `.env` secrets in what Gemini CLI reads (`AfterTool` hooks on `read_file`, `run_shell_command`, `grep`, `web_fetch` and MCP output) and restores the real values in the files it writes (`BeforeTool` on `write_file`/`replace`); also bundles a local stdio MCP server. Install: `gemini extensions install https://github.com/963239327/pasteshield-secret-sanitizer`. MIT, no telemetry.
 - [rust-convert](https://github.com/TranHoaiPhu/rust-convert) - Zero-dependency polyglot Rust migration triage across 11 languages, FFI-boundary analyzer, anti-test-weakening guard, redacted byte-level differential oracle, local stdio MCP server (`rust-convert --mcp`), and 6 Agent Skills. MIT. Install: `gemini extensions install https://github.com/TranHoaiPhu/rust-convert`.
 - [ReMynd](https://remyndai.com) - ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. Works with Claude Code, Codex, or any MCP agent on the free plan; cloud AI uses zero-retention endpoints.
+- [Caprock Skills](https://github.com/dspv/skills) - Ten skills for sessions with Gemini CLI and other coding agents: check a plan before editing, review a diff, stop a repeating step, set up git worktrees, and hand off to the next session.
 
 ## Cloud & Dev Tools
 

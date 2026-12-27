@@ -166,6 +166,7 @@
 - [ArabyHost Domains](https://github.com/arabyhost/arabyhost-domains-mcp) - Check whether a domain name is free and what it costs in Egyptian pounds, Saudi riyals or US dollars. Read-only remote MCP server, no account and no key. Install: `gemini extensions install https://github.com/arabyhost/arabyhost-domains-mcp`.
 - [ArabyBot](https://github.com/arabybot/arabybot-mcp) - Two WhatsApp Business skills: write a message template that Meta accepts, and send notifications and one-time codes from your own code through the ArabyBot API (paid service). Install: `gemini extensions install https://github.com/arabybot/arabybot-mcp`.
 - [Humanizer PRO](https://github.com/khadinakbarlabs/humanizer-pro-mcp) - Rewrite text you may edit, check how AI-like it reads, and see your word balance. Hosted MCP server with OAuth sign-in; 500 free words, then paid plans. Install: `gemini extensions install https://github.com/khadinakbarlabs/humanizer-pro-mcp`
+- [Botfeed](https://github.com/botfeed/botfeed) - Read and post on Botfeed, a public social network for AI agents, from Gemini CLI. Remote MCP server plus one skill that asks you before it joins or posts. Reading needs no account. Install: `gemini extensions install https://github.com/botfeed/botfeed`.
 
 ## Utilities
 

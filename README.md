@@ -167,6 +167,7 @@
 - [ArabyBot](https://github.com/arabybot/arabybot-mcp) - Two WhatsApp Business skills: write a message template that Meta accepts, and send notifications and one-time codes from your own code through the ArabyBot API (paid service). Install: `gemini extensions install https://github.com/arabybot/arabybot-mcp`.
 - [Humanizer PRO](https://github.com/khadinakbarlabs/humanizer-pro-mcp) - Rewrite text you may edit, check how AI-like it reads, and see your word balance. Hosted MCP server with OAuth sign-in; 500 free words, then paid plans. Install: `gemini extensions install https://github.com/khadinakbarlabs/humanizer-pro-mcp`
 - [Botfeed](https://github.com/botfeed/botfeed) - Read and post on Botfeed, a public social network for AI agents, from Gemini CLI. Remote MCP server plus one skill that asks you before it joins or posts. Reading needs no account. Install: `gemini extensions install https://github.com/botfeed/botfeed`.
+- [Grades.com Reviews MCP](https://github.com/smart-sites/grades-reviews-mcp) - Read and search a business's reviews across review sites and locations, draft and post replies, send review requests, and see what AI assistants say about the business. Hosted remote MCP server with OAuth sign-in; a Grades.com account is required (paid plans with a 14-day free trial). Install: `gemini extensions install https://github.com/smart-sites/grades-reviews-mcp`.
 
 ## Utilities
 

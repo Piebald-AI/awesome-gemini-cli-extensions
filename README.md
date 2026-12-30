@@ -249,6 +249,7 @@
 - [Caprock Skills](https://github.com/dspv/skills) - Ten skills for sessions with Gemini CLI and other coding agents: check a plan before editing, review a diff, stop a repeating step, set up git worktrees, and hand off to the next session.
 - [RankCLI](https://github.com/integrallis/rankcli) - Gemini CLI extension that adds the RankCLI MCP server for technical SEO and AI-search audits of a URL or build directory: AI crawler access, robots.txt, canonicals, structured data and Core Web Vitals.
 - [shipcard](https://github.com/otterolie/shipcard) - Finds out why a link shows no image or the wrong title when shared, and whether search engines and AI assistants can read the site, then points Gemini CLI to the source files to fix. Local MCP server and an Agent Skill, no API key.
+- [JOps for Jenkins](https://github.com/PerrinYong/jops-for-jenkins) - Gemini CLI extension, Agent Skill, and zero-dependency Go CLI (`jops`, prebuilt for Linux, macOS, and Windows) for Jenkins CI/CD engineering. Handles repeatable Jenkins setup, job discovery, build triggering, compact status following, failure diagnosis, and artifact verification through deterministic CLI commands while preserving full Jenkinsfile, node, and JCasC configuration depth. Apache-2.0. Install: `gemini extensions install https://github.com/PerrinYong/jops-for-jenkins`.
 
 ## Cloud & Dev Tools
 

@@ -189,6 +189,13 @@
 - [Ask Once](https://github.com/Moaz-Khur/ask-once) - Turns a vague request, rough project goal or vague bug report into one clear, token-saving prompt for Gemini CLI, asking at most two questions. Install: `gemini extensions install https://github.com/Moaz-Khur/ask-once`.
 - [DotBGE (`bge-encryption`)](https://github.com/dotbge/bge-cli) - Local-first file and folder encryption for Gemini CLI in the open `.bge` v3 format (RSA-4096-OAEP + AES-256-GCM) via the free `bge` CLI: encrypts to a public-key-only address book (`~/.bge`) with pinned Key IDs (`--recipient-id`), post-write `--verify`, and versioned `--json` output without exposing private keys or passphrases. [Website](https://dotbge.app/agents?utm_source=awesome-gemini-cli-extensions&utm_medium=referral). Install: `gemini extensions install https://github.com/dotbge/bge-cli`.
 - [Wondel.ai Skills](https://github.com/wondelai/skills) - 67 Agent Skills that apply methods from well-known business, design and engineering books to your own product: pricing, positioning, usability reviews, refactoring, system design. MIT. Install: `gemini extensions install https://github.com/wondelai/skills`.
+- [Converter](https://github.com/geragarazagh/converter) - Converts files between formats: video, audio, images, PDF, documents, e-books, archives.
+- [Your Downloader](https://github.com/geragarazagh/your-downloader) - Downloads video, audio, subtitles and comments from YouTube and other sites with yt-dlp.
+- [Offline TTS](https://github.com/geragarazagh/offline-tts) - Reads text aloud into an audio file with the computer's own voices, offline.
+- [Offline STT](https://github.com/geragarazagh/offline-stt) - Turns audio or video into text or subtitles offline with local speech models, and keeps a dictation dictionary accurate.
+- [MP3 to M4B](https://github.com/geragarazagh/mp3-to-m4b) - Joins mp3 parts into one .m4b audiobook with chapters and cover.
+- [Macliner](https://github.com/geragarazagh/macliner) - Cleans, updates and checks a Mac.
+- [Pan Roast](https://github.com/geragarazagh/pan-roast) - Finds what is wrong with code, a text, a design, a plan, a story or a decision, and checks every fault before showing it.
 
 ## Development
 

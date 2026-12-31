@@ -195,6 +195,7 @@
 - [Offline STT](https://github.com/geragarazagh/offline-stt) - Turns audio or video into text or subtitles offline with local speech models, and keeps a dictation dictionary accurate.
 - [MP3 to M4B](https://github.com/geragarazagh/mp3-to-m4b) - Joins mp3 parts into one .m4b audiobook with chapters and cover.
 - [Macliner](https://github.com/geragarazagh/macliner) - Cleans, updates and checks a Mac.
+- [Pan Roast](https://github.com/geragarazagh/pan-roast) - Finds what is wrong with code, a text, a design, a plan, a story or a decision, and checks every fault before showing it.
 
 ## Development
 

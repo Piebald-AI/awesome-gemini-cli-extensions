@@ -173,6 +173,7 @@
 - [Grades.com Reviews MCP](https://github.com/smart-sites/grades-reviews-mcp) - Read and search a business's reviews across review sites and locations, draft and post replies, send review requests, and see what AI assistants say about the business. Hosted remote MCP server with OAuth sign-in; a Grades.com account is required (paid plans with a 14-day free trial). Install: `gemini extensions install https://github.com/smart-sites/grades-reviews-mcp`.
 - [HelpRange](https://github.com/HelpRange/helprange-mcp) - Share documents as tracked links, set up data rooms and see who read which page. Remote MCP server with OAuth sign-in plus 2 skills that ask before they send an invitation. Install: `gemini extensions install https://github.com/HelpRange/helprange-mcp`
 - [Crossly](https://github.com/crossly-dev/crossly-gemini) - Crosslist on eBay, Poshmark, Mercari, Depop, Etsy and more from Gemini CLI: listings, inventory, orders, sales and offers through the Crossly MCP server (`@crossly/mcp`), with `/crossly:sales`, `/crossly:stale` and `/crossly:crosspost` commands. Requires a Crossly personal access token. Install: `gemini extensions install https://github.com/crossly-dev/crossly-gemini`.
+- [iShine B2B MCP (`ishine-b2b-mcp`)](https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp) - B2B sourcing MCP server for home-use IPL and LED light-therapy devices: 10 keyless read-only catalogue tools, 2 keyless tools that forward buyer contact details to the vendor with explicit consent, and 2 tools that need a vendor-issued key.
 
 ## Utilities
 
